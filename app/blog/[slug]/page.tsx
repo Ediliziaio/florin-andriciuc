@@ -72,7 +72,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const sameTopic = others.filter(
     (x) => (a.relatedProject && x.relatedProject === a.relatedProject) || x.category === a.category,
   );
-  const more = [...sameTopic, ...others.filter((x) => !sameTopic.includes(x))].slice(0, 2);
+  // Il secondo posto va all'articolo che segue nell'elenco (a giro): con i soli
+  // criteri tematici alcuni articoli non comparivano mai e avevano come unico
+  // link interno l'indice del blog.
+  const published = publishedArticles();
+  const position = published.findIndex((x) => x.slug === a.slug);
+  const next = position >= 0 && published.length > 1 ? published[(position + 1) % published.length] : undefined;
+  const ranked = [...sameTopic, ...others.filter((x) => !sameTopic.includes(x))];
+  const more = next
+    ? [...ranked.filter((x) => x.slug !== next.slug).slice(0, 1), next]
+    : ranked.slice(0, 2);
   const url = `${site.domain}/blog/${a.slug}`;
   const headings = articleHeadings(a.body);
 
