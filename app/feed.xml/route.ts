@@ -34,7 +34,7 @@ export async function GET() {
     <title>Blog di ${escapeXml(site.name)}</title>
     <link>${site.domain}/blog</link>
     <atom:link href="${site.domain}/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri. Articoli di Florin Andriciuc e guide della Redazione.</description>
+    <description>Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri.</description>
     <language>it-IT</language>
 ${items}
   </channel>

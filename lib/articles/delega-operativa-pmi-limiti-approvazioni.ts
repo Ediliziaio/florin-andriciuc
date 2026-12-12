@@ -149,5 +149,5 @@ export const articleDelegaOperativa = {
       "text": "Alla fine del primo mese, chiediti se il lavoro continua durante una mezza giornata di assenza del titolare. Non è un test in cui si lascia l'azienda senza contatti: si osserva se la persona incaricata ha le fonti e il sostituto necessari, se le eccezioni arrivano al ruolo giusto e se la coda non si gonfia a causa delle pratiche comuni. Un piccolo perimetro che funziona da solo, con eccezioni riconoscibili e decisioni rintracciabili, è una base più concreta di una riorganizzazione generale raccontata su un diagramma. La decisione successiva da delegare dovrebbe nascere da quello che il registro ha mostrato, non dalla fretta di estendere il modello a tutto."
     }
   ],
-  "author": "Redazione"
+  "author": "Florin Andriciuc"
 } satisfies Article;

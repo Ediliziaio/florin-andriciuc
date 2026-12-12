@@ -25,7 +25,7 @@ function blogSchema() {
     url: `${site.domain}/blog`,
     name: `Blog di ${site.name}`,
     description:
-      "Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri. Articoli di Florin Andriciuc e guide della Redazione.",
+      "Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri.",
     inLanguage: "it-IT",
     author: { "@id": `${site.domain}/#florin` },
     isPartOf: { "@id": `${site.domain}/#website` },
@@ -35,7 +35,7 @@ function blogSchema() {
       url: `${site.domain}/blog/${a.slug}`,
       datePublished: a.date,
       ...(a.updated ? { dateModified: a.updated } : {}),
-      author: a.author ? { "@type": "Organization", name: a.author, url: `${site.domain}/blog` } : { "@id": `${site.domain}/#florin` },
+      author: a.author === "Redazione" ? { "@type": "Organization", name: a.author, url: `${site.domain}/blog` } : { "@id": `${site.domain}/#florin` },
     })),
   };
 }
@@ -43,7 +43,7 @@ function blogSchema() {
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri. Articoli di Florin Andriciuc e guide della Redazione.",
+    "Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri.",
   alternates: { canonical: "/blog" },
 };
 
