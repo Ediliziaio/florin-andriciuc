@@ -18,6 +18,7 @@ import { articleVendereSenzaSvendere } from "./articles/vendere-senza-svendere";
 // vedi docs/calendario-editoriale.md e publishedArticles() qui sotto).
 import { articlePrezzoGiusto } from "./articles/prezzo-giusto-in-edilizia";
 import { articleImpresaCheDependeDaTe } from "./articles/impresa-che-dipende-da-te";
+import { articleDelegaOperativa } from "./articles/delega-operativa-pmi-limiti-approvazioni";
 import { articleScegliereIClienti } from "./articles/scegliere-i-clienti";
 import { articleSopralluogoEVendita } from "./articles/sopralluogo-e-vendita";
 import { articleCosaNonFareiFareAllAi } from "./articles/cosa-non-farei-fare-all-ai";
@@ -181,6 +182,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleDelegaOperativa,
   ...growthArticles,
   articleValutareProgettoAi,
   articleQuantoSpendevoInPubblicita,

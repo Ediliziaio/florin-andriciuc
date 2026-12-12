@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     // sono già lunghi e il suffisso li porterebbe sempre oltre i 60 char della SERP.
     title: { absolute: a.seoTitle ?? a.title },
     description: a.seoDescription ?? a.excerpt,
+    ...(a.author ? { authors: [{ name: a.author, url: `${site.domain}/blog` }] } : {}),
     alternates: { canonical: `/blog/${a.slug}` },
     openGraph: {
       type: "article",
@@ -91,7 +92,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <TrackView event="ViewContent" name={a.title} category={a.category} />
       <JsonLd
         data={[
-          articleSchema({ headline: a.title, description: a.excerpt, url, datePublished: a.date, dateModified: a.updated, image: a.cover ? `${site.domain}${a.cover}` : `${url}/opengraph-image`, wordCount: countWords(a) }),
+          articleSchema({ headline: a.title, description: a.excerpt, url, datePublished: a.date, dateModified: a.updated, image: a.cover ? `${site.domain}${a.cover}` : `${url}/opengraph-image`, wordCount: countWords(a), ...(a.author ? { author: { "@type": "Organization", name: a.author, url: `${site.domain}/blog` } } : {}) }),
           breadcrumbSchema([
             { name: "Home", url: site.domain },
             { name: "Blog", url: `${site.domain}/blog` },
@@ -121,10 +122,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <h1 className="mt-5 text-[2.2rem] sm:text-[3rem] font-extrabold leading-[1.06]">{a.title}</h1>
               <p className="mt-5 text-lg text-muted leading-relaxed">{a.excerpt}</p>
               <div className="mt-6 flex items-center gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-navy-900 font-display text-sm font-extrabold text-white">FA</span>
+                <span className="grid h-11 w-11 place-items-center rounded-full bg-navy-900 font-display text-sm font-extrabold text-white" aria-hidden="true">{a.author ? "R" : "FA"}</span>
                 <div className="leading-tight">
-                  <p className="font-display text-sm font-bold text-navy-900">Florin Andriciuc</p>
-                  <p className="text-xs text-muted">{site.role}</p>
+                  <p className="font-display text-sm font-bold text-navy-900">{a.author ?? "Florin Andriciuc"}</p>
+                  {!a.author && <p className="text-xs text-muted">{site.role}</p>}
                 </div>
               </div>
               {/* Aggiungi ai preferiti su Google: link diretto, senza script di Google */}

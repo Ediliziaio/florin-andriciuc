@@ -133,6 +133,7 @@ export function articleSchema(opts: {
   datePublished: string;
   dateModified?: string;
   wordCount?: number;
+  author?: { "@type": "Organization"; name: string; url: string };
   image?: string;
 }): Json {
   return {
@@ -145,7 +146,7 @@ export function articleSchema(opts: {
     datePublished: opts.datePublished,
     dateModified: opts.dateModified ?? opts.datePublished,
     inLanguage: "it-IT",
-    author: { "@id": `${site.domain}/#florin` },
+    author: opts.author ?? { "@id": `${site.domain}/#florin` },
     // L'@id deve coincidere con quello dichiarato in organizationSchema (AEDIX),
     // altrimenti il publisher resta un nodo vuoto per Google e gli LLM.
     publisher: { "@id": `${AEDIX.url}#organization` },
