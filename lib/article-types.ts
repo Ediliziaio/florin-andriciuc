@@ -19,6 +19,8 @@ export type Article = {
   updated?: string;
   readingTime: string;
   category: string;
+  /** Firma della redazione; gli articoli esistenti conservano la propria firma. */
+  author?: "Redazione";
   // Brand dell'ecosistema a cui l'articolo rimanda (slug in lib/projects.ts)
   relatedProject?: string;
   /** Original editorial cover; optional for legacy articles. */
