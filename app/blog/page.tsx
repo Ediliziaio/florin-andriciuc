@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { PriorityReading } from "@/components/PriorityReading";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -24,7 +25,7 @@ function blogSchema() {
     url: `${site.domain}/blog`,
     name: `Blog di ${site.name}`,
     description:
-      "Idee pratiche per l'impresa edile: gestione, marketing, vendita e controllo di gestione, scritte in prima persona da Florin Andriciuc.",
+      "Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri. Articoli di Florin Andriciuc e guide della Redazione.",
     inLanguage: "it-IT",
     author: { "@id": `${site.domain}/#florin` },
     isPartOf: { "@id": `${site.domain}/#website` },
@@ -34,7 +35,7 @@ function blogSchema() {
       url: `${site.domain}/blog/${a.slug}`,
       datePublished: a.date,
       ...(a.updated ? { dateModified: a.updated } : {}),
-      author: { "@id": `${site.domain}/#florin` },
+      author: a.author ? { "@type": "Organization", name: a.author, url: `${site.domain}/blog` } : { "@id": `${site.domain}/#florin` },
     })),
   };
 }
@@ -42,7 +43,7 @@ function blogSchema() {
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Idee pratiche per l'impresa edile: gestione, marketing, vendita e controllo di gestione. Zero fuffa, scritte da un imprenditore per gli imprenditori.",
+    "Idee pratiche per l’impresa edile: gestione, marketing, vendita e numeri. Articoli di Florin Andriciuc e guide della Redazione.",
   alternates: { canonical: "/blog" },
 };
 
@@ -73,8 +74,12 @@ export default function BlogPage() {
           >
             <div className="relative flex min-h-[220px] items-center justify-center bg-gradient-to-br from-brand-50 to-accent-100 p-8">
               <div aria-hidden className="absolute inset-0 bg-grid opacity-60" />
-              <span className="absolute left-6 top-6 inline-flex w-fit rounded-full bg-navy-900 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">In evidenza</span>
-              <ArticleIllustration kind={kindFromProject(featured.relatedProject)} className="relative block h-auto w-full max-w-[280px]" />
+              <span className="absolute left-6 top-6 z-10 inline-flex w-fit rounded-full bg-navy-900 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">In evidenza</span>
+              {featured.author && featured.cover ? (
+                <Image src={featured.cover} alt={featured.coverAlt ?? featured.title} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+              ) : (
+                <ArticleIllustration kind={kindFromProject(featured.relatedProject)} className="relative block h-auto w-full max-w-[280px]" />
+              )}
             </div>
             <div className="p-8">
               <div className="flex items-center gap-2 text-xs text-muted">
@@ -96,6 +101,7 @@ export default function BlogPage() {
           {rest.map((a, i) => (
             <Reveal key={a.slug} delay={i * 90}>
               <Link href={`/blog/${a.slug}`} className="card-lift group flex h-full flex-col rounded-2xl border border-line bg-white p-6 hover:border-brand-400">
+                {a.author && a.cover && <Image src={a.cover} alt={a.coverAlt ?? a.title} width={1200} height={630} sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" className="mb-4 aspect-[1200/630] w-full rounded-xl object-cover" />}
                 <div className="flex items-center gap-2 text-xs">
                   <Pill>{a.category}</Pill>
                   <span className="text-muted">{a.readingTime}</span>
