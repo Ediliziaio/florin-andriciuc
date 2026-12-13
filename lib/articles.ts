@@ -18,6 +18,7 @@ import { articleVendereSenzaSvendere } from "./articles/vendere-senza-svendere";
 // vedi docs/calendario-editoriale.md e publishedArticles() qui sotto).
 import { articlePrezzoGiusto } from "./articles/prezzo-giusto-in-edilizia";
 import { articleImpresaCheDependeDaTe } from "./articles/impresa-che-dipende-da-te";
+import { articleRiunioniRicorrenti } from "./articles/ridurre-riunioni-ricorrenti-pmi";
 import { articleProgettoPilota } from "./articles/quando-fermare-progetto-pilota-pmi";
 import { articleDelegaOperativa } from "./articles/delega-operativa-pmi-limiti-approvazioni";
 import { articleScegliereIClienti } from "./articles/scegliere-i-clienti";
@@ -183,6 +184,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleRiunioniRicorrenti,
   articleProgettoPilota,
   articleDelegaOperativa,
   ...growthArticles,
