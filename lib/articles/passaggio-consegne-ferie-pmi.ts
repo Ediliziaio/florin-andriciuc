@@ -131,7 +131,7 @@ export const articleConsegneFerie: Article = {
     },
     {
       "type": "p",
-      "text": "Il [modello di continuità operativa di Ready.gov](https://www.ready.gov/sites/default/files/2020-03/business-continuity-plan.pdf) distingue ruoli, responsabilità e risorse; la [guida FEMA sulla continuità](https://www.fema.gov/sites/default/files/2020-07/Continuity-Guidance-Circular_031218.pdf) tratta anche la copertura temporanea delle responsabilità. Sono riferimenti statunitensi pensati per contesti più ampi e qui non sono presentati come obblighi per una PMI italiana. L’adattamento sta nel prendere tre idee utili, nominare chi agisce, offrire accesso alle informazioni pertinenti e verificare la copertura, senza ricopiare un piano di emergenza per organizzare cinque giorni di ferie."
+      "text": "La [guida australiana ai piani di emergenza per le imprese](https://business.gov.au/planning/business-plans/develop-an-emergency-management-plan) distingue la continuità operativa dai piani di risposta e ripresa e dedica spazio a ruoli e responsabilità. È un riferimento pensato per contesti più ampi e qui non è presentato come obbligo per una PMI italiana. L’adattamento sta nel prendere tre idee utili, nominare chi agisce, offrire accesso alle informazioni pertinenti e verificare la copertura, senza ricopiare un piano di emergenza per organizzare cinque giorni di ferie."
     },
     {
       "type": "p",
