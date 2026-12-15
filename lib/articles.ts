@@ -19,6 +19,7 @@ import { articleVendereSenzaSvendere } from "./articles/vendere-senza-svendere";
 import { articlePrezzoGiusto } from "./articles/prezzo-giusto-in-edilizia";
 import { articleImpresaCheDependeDaTe } from "./articles/impresa-che-dipende-da-te";
 import { articleRiunioniRicorrenti } from "./articles/ridurre-riunioni-ricorrenti-pmi";
+import { articleBackupPMI } from "./articles/backup-pmi-prova-ripristino";
 import { articleDipendenzaCliente } from "./articles/dipendenza-cliente-principale-pmi";
 import { articleConsegneFerie } from "./articles/passaggio-consegne-ferie-pmi";
 import { articleAbbonamentiSoftware } from "./articles/gestire-abbonamenti-software-pmi-rinnovi";
@@ -187,6 +188,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleBackupPMI,
   articleDipendenzaCliente,
   articleConsegneFerie,
   articleAbbonamentiSoftware,
