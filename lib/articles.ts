@@ -1,3 +1,4 @@
+import { articleDisservizioClienti } from "./articles/comunicare-disservizio-clienti-pmi";
 import { articleIntervisteClienti } from "./articles/interviste-clienti-pmi";
 import { articleRegistroDecisioni } from "./articles/registro-decisioni-pmi";
 import { growthArticles } from "./growth-articles";
@@ -190,6 +191,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleDisservizioClienti,
   articleIntervisteClienti,
   articleRegistroDecisioni,
   articleBackupPMI,
