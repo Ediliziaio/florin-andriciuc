@@ -1,3 +1,4 @@
+import { articleErroriOperativi } from "./articles/errori-operativi-ricorrenti-pmi";
 import { articleLimiteLavori } from "./articles/limite-lavori-aperti-pmi";
 import { articleDisservizioClienti } from "./articles/comunicare-disservizio-clienti-pmi";
 import { articleIntervisteClienti } from "./articles/interviste-clienti-pmi";
@@ -192,6 +193,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleErroriOperativi,
   articleLimiteLavori,
   articleDisservizioClienti,
   articleIntervisteClienti,
