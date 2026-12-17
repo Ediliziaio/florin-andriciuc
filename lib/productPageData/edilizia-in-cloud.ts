@@ -2,7 +2,7 @@ import type { ProductPage } from "./types";
 
 export const productPageEdiliziaInCloud: ProductPage = {
   slug: "edilizia-in-cloud",
-  seoTitle: "EdiliziaInCloud — il gestionale per l'impresa edile",
+  seoTitle: "Edilizia in Cloud per le imprese | Florin Andriciuc",
   seoDescription:
     "EdiliziaInCloud: il gestionale cloud per preventivi, commesse, cantieri, DDT e fatturazione. Pensato per chi costruisce, non per i contabili.",
   keywords: [
@@ -14,7 +14,7 @@ export const productPageEdiliziaInCloud: ProductPage = {
   ],
   hero: {
     eyebrow: "Il gestionale per l'impresa edile",
-    h1: "La tua impresa gira su Excel, WhatsApp e la tua testa. Poi ti ammali.",
+    h1: "Come controllare una commessa con Edilizia in Cloud",
     intro:
       "Preventivi in una cartella, DDT in furgone, materiali su un foglio vecchio di sei mesi. Ogni pezzo vive in un posto diverso e nessuno parla con l'altro. EdiliziaInCloud tiene preventivo, commessa, cantiere, magazzino e fattura nello stesso posto. Apri il telefono e sai a che punto sei.",
   },
@@ -76,22 +76,22 @@ export const productPageEdiliziaInCloud: ProductPage = {
       text: "Ogni contatto e ogni preventivo restano tracciati. L'AI ti prepara il lavoro noioso e ti ricorda chi devi richiamare prima che il cliente si raffreddi.",
     },
   ],
-  howTitle: "Come parte, in pratica",
+  howTitle: "Una prova su una commessa da 12.000 euro",
   steps: [
     {
       n: "01",
-      title: "Carichi il tuo listino",
-      text: "Prezzi e voci che usi ogni giorno entrano una volta sola. Da lì ogni preventivo esce già impostato a modo tuo.",
+      title: "Parti dal preventivo accettato",
+      text: "Scegli un lavoro concluso. In questo esempio il prezzo concordato è 12.000 euro. Hai previsto 4.500 euro di materiali e 3.500 di manodopera. Prima delle spese generali restano 4.000 euro.",
     },
     {
       n: "02",
-      title: "Il cantiere gira dentro l'app",
-      text: "Preventivo accettato, commessa aperta. Materiali, DDT, foto e ore finiscono tutti nello stesso posto, senza fogli sparsi.",
+      title: "Confronta consegne e fatture",
+      text: "Riunisci i DDT della commessa e abbinali alle fatture. Se i materiali consegnati costano 4.900 euro, verifica quali righe spiegano i 400 euro in più. Conta ogni acquisto una volta sola.",
     },
     {
       n: "03",
-      title: "Chiudi e fatturi",
-      text: "A fine lavoro hai già margine reale e fattura pronta. Un pulsante e allo SDI ci pensa lui.",
+      title: "Verifica quanto resta",
+      text: "Con 3.800 euro di ore registrate e 4.900 di materiali, il margine diretto è 3.300 euro. Dei 700 euro persi rispetto al preventivo, 300 vengono dalle ore. Parti da questa voce per rivedere la stima del prossimo lavoro.",
     },
   ],
   founderQuote:
