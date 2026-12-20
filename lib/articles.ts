@@ -1,3 +1,4 @@
+import { articleRitiroServizio } from "./articles/ritirare-servizio-catalogo-clienti-pmi";
 import { articleOrdineMinimo } from "./articles/ordine-minimo-pmi-costo-ordini-piccoli";
 import { articlePersonalizzazioni } from "./articles/personalizzazioni-clienti-opzioni-catalogo-pmi";
 import { articleErroriOperativi } from "./articles/errori-operativi-ricorrenti-pmi";
@@ -195,6 +196,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleRitiroServizio,
   articleOrdineMinimo,
   articlePersonalizzazioni,
   articleErroriOperativi,
