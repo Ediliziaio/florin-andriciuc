@@ -1,3 +1,4 @@
+import { articlePreMortem } from "./articles/pre-mortem-lancio-progetto-pmi";
 import { articleRitiroServizio } from "./articles/ritirare-servizio-catalogo-clienti-pmi";
 import { articleOrdineMinimo } from "./articles/ordine-minimo-pmi-costo-ordini-piccoli";
 import { articlePersonalizzazioni } from "./articles/personalizzazioni-clienti-opzioni-catalogo-pmi";
@@ -196,6 +197,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articlePreMortem,
   articleRitiroServizio,
   articleOrdineMinimo,
   articlePersonalizzazioni,
