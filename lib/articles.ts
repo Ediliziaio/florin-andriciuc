@@ -1,3 +1,4 @@
+import { articleProvaAssunzioneUfficio } from "./articles/prova-pratica-selezione-prima-assunzione-ufficio";
 import { articlePreMortem } from "./articles/pre-mortem-lancio-progetto-pmi";
 import { articleRitiroServizio } from "./articles/ritirare-servizio-catalogo-clienti-pmi";
 import { articleOrdineMinimo } from "./articles/ordine-minimo-pmi-costo-ordini-piccoli";
@@ -197,6 +198,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleProvaAssunzioneUfficio,
   articlePreMortem,
   articleRitiroServizio,
   articleOrdineMinimo,
