@@ -15,10 +15,6 @@ export const articlePreMortem: Article = {
   "coverCaption": "Immagine illustrativa generata con IA.",
   "body": [
     {
-      "type": "p",
-      "text": "Testo generato con intelligenza artificiale."
-    },
-    {
       "type": "h2",
       "text": "Il pre-mortem mette alla prova il piano, non chi l’ha scritto"
     },
