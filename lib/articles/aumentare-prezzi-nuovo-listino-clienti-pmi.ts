@@ -16,10 +16,6 @@ export const articleNuovoListino: Article = {
   "body": [
     {
       "type": "p",
-      "text": "Testo generato con intelligenza artificiale."
-    },
-    {
-      "type": "p",
       "text": "Aumentare i prezzi senza confondere i clienti significa distinguere il nuovo listino commerciale dagli impegni che l'azienda ha già assunto. Decidi quali nuove proposte utilizzeranno le condizioni aggiornate, quali ordini devono continuare con le condizioni concordate e quali rapporti richiedono una verifica prima del prossimo rinnovo. Un cliente storico può acquistare oggi un servizio nuovo: non tutto quello che compra appartiene necessariamente alla stessa versione del listino."
     },
     {
