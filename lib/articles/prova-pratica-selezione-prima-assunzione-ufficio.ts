@@ -15,10 +15,6 @@ export const articleProvaAssunzioneUfficio: Article = {
   "coverCaption": "Immagine illustrativa generata con IA.",
   "body": [
     {
-      "type": "p",
-      "text": "Testo generato con intelligenza artificiale."
-    },
-    {
       "type": "h2",
       "text": "La prova deve mostrare il lavoro, non premiare chi indovina"
     },

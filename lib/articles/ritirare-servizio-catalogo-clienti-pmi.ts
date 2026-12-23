@@ -16,10 +16,6 @@ export const articleRitiroServizio: Article = {
   "body": [
     {
       "type": "p",
-      "text": "Testo generato con intelligenza artificiale."
-    },
-    {
-      "type": "p",
       "text": "Ritirare un servizio dal catalogo non significa spegnerlo nello stesso giorno per chi lo usa. Significa prendere tre decisioni distinte: da quando non accettare nuovi ordini, come accompagnare gli impegni ancora aperti e quale prova autorizza a terminare il vecchio percorso. La prova non è avere inviato un annuncio. È poter dire, cliente per cliente, chi è passato alla soluzione successiva, chi deve ancora ricevere qualcosa e chi resta seguito come eccezione."
     },
     {
