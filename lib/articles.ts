@@ -1,3 +1,4 @@
+import { articleMakeOrBuy } from "./articles/esternalizzare-attivita-aziendali-make-or-buy-pmi";
 import { articleNuovoListino } from "./articles/aumentare-prezzi-nuovo-listino-clienti-pmi";
 import { articleRichiesteInterne } from "./articles/regole-richieste-interne-urgenti-pmi";
 import { articleProvaAssunzioneUfficio } from "./articles/prova-pratica-selezione-prima-assunzione-ufficio";
@@ -200,6 +201,7 @@ const baseArticles: Article[] = [
 
 // Tutti gli articoli (anche quelli programmati nel futuro), ordinati per data.
 export const articles: Article[] = [
+  articleMakeOrBuy,
   articleNuovoListino,
   articleRichiesteInterne,
   articleProvaAssunzioneUfficio,
