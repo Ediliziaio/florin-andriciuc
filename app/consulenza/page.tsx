@@ -56,6 +56,10 @@ const perChi = [
 
 const faq = [
   {
+    q: "Quali numeri preparo per la consulenza sulla mia impresa edile?",
+    a: "Scegli una commessa chiusa di recente. Annota il prezzo concordato, gli extra approvati, le ore previste e quelle effettive, il costo dei materiali e quanto resta da incassare. Se avevi stimato 80 ore e ne hai usate 104, ricostruiamo insieme dove sono finite quelle 24 ore. Per il primo confronto bastano cifre anonime, senza nominativi dei clienti o documenti riservati.",
+  },
+  {
     q: "Cosa comprende la consulenza per imprese edili?",
     a: "La consulenza parte dalla tua situazione reale: dove perdi tempo, dove sfugge il margine, perché i clienti non arrivano. Insieme individuiamo la leva da cui partire — gestione, marketing, vendita o controllo di gestione — e definiamo i passi concreti per metterla a terra sul tuo modo di lavorare.",
   },
